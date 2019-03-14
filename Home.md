@@ -31,7 +31,7 @@ _get_var(), check_var(), record_soft_failure()_), but not the system
 under test (e.g. _send_keys(), assert_screen()_ etc.)
 
 <details> 
-  <summary><i>Example of accessing Page layer from Test Module</i></summary>
+  <summary><b><i><u>Example of accessing Page layer from Test Module</u></i></b></summary>
   
 `get_var` in combination with `record_soft_failure` to just report the
 issue to openQA is ok, but using `get_var` to change the flow in a
